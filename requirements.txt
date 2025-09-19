@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pdfplumber
+python-docx
+pillow
+pytesseract
+sqlalchemy
+alembic
+requests
+python-dotenv
+sentence-transformers
+transformers
+faiss-cpu
